@@ -17,7 +17,7 @@ jobs:
       - run: echo "$GITHUB_RUN_ID" >run-id.txt
 
       - id: commit
-        uses: amezin/create-commit-action@8b38a7bfa021058550473b6dd7aae378d809381e # v2.0.4
+        uses: amezin/create-commit-action@6e5a3858f7b492fcc4c11d1bbe51bc265167ba00 # v2.0.7
         with:
           message: Auto-generated commit
           files: run-id.txt
